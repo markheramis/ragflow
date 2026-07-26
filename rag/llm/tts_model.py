@@ -237,7 +237,7 @@ class QwenTTS(Base):
 
 
 class OpenAITTS(HTTPBasedTTS):
-    _FACTORY_NAME = "OpenAI"
+    _FACTORY_NAME = ["OpenAI", "OpenRouter"]
 
     def __init__(self, key, model_name="tts-1", base_url="https://api.openai.com/v1"):
         if not base_url:

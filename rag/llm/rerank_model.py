@@ -234,7 +234,7 @@ class LmStudioRerank(Base):
 
 
 class OpenAI_APIRerank(Base):
-    _FACTORY_NAME = "OpenAI-API-Compatible"
+    _FACTORY_NAME = ["OpenAI-API-Compatible", "OpenRouter"]
 
     def __init__(self, key, model_name, base_url):
         normalized_base_url = (base_url or "").strip()

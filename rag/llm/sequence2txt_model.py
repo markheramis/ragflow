@@ -51,7 +51,7 @@ class Base(ABC):
 
 
 class GPTSeq2txt(Base):
-    _FACTORY_NAME = "OpenAI"
+    _FACTORY_NAME = ["OpenAI", "OpenRouter"]
 
     def __init__(self, key, model_name="whisper-1", base_url="https://api.openai.com/v1", **kwargs):
         if not base_url:

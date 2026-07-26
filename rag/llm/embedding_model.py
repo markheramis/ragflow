@@ -850,7 +850,7 @@ class LmStudioEmbed(LocalAIEmbed):
 
 
 class OpenAI_APIEmbed(OpenAIEmbed):
-    _FACTORY_NAME = ["VLLM", "OpenAI-API-Compatible"]
+    _FACTORY_NAME = ["VLLM", "OpenAI-API-Compatible", "OpenRouter"]
 
     def __init__(self, key, model_name, base_url):
         if not base_url:
